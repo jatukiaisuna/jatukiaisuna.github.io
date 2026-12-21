@@ -1,0 +1,891 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>警察队长的马眼_城市巡防纪实_安全巡查与应急装备</title>
+<meta name="description" content="警察队长的马眼是城市巡防与安全巡查的纪实品牌，记录警察队长一线勤务、应急装备、社区巡防与反诈宣传，呈现可靠、透明的警务风采。">
+<meta name="keywords" content="警察队长的马眼,城市巡防,安全巡查,基层警务,应急装备">
+<meta name="author" content="警察队长的马眼">
+<meta property="og:title" content="警察队长的马眼_城市巡防纪实_安全巡查与应急装备">
+<meta property="og:description" content="警察队长的马眼，记录一线警察队长的巡防日常、装备细节与社区安全行动。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1b4f8a;
+  --brand-dark:#12335c;
+  --brand-light:#3a7bc8;
+  --accent:#d98a2b;
+  --accent-soft:#f6e3c8;
+  --ink:#1f2733;
+  --ink-soft:#4d5a6b;
+  --line:#dfe5ec;
+  --bg:#f6f8fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(19,51,92,.10);
+  --shadow-lg:0 14px 40px rgba(19,51,92,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+ul{padding-left:1.1em}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1180px;margin:0 auto;padding:.7rem 1rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.logo{
+  font-weight:800;font-size:1.12rem;letter-spacing:.02em;
+  color:var(--brand-dark);white-space:nowrap;
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo::before{
+  content:"";width:.72rem;height:.72rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand-light),var(--accent));
+  box-shadow:0 0 0 4px rgba(58,123,200,.14);
+}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;
+  padding:.5rem .8rem;border-radius:10px;font-size:.95rem;cursor:pointer;
+}
+.nav{display:flex;gap:1.1rem;align-items:center;flex-wrap:wrap}
+.nav a{
+  font-size:.94rem;color:var(--ink-soft);padding:.25rem 0;
+  border-bottom:2px solid transparent;transition:.2s;
+}
+.nav a:hover,.nav a:focus-visible{color:var(--brand);border-bottom-color:var(--accent);text-decoration:none}
+.nav a.active{color:var(--brand);font-weight:700;border-bottom-color:var(--brand)}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#0f2c4e 0%,#1b4f8a 55%,#2f6bb0 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(circle at 82% 18%,rgba(217,138,43,.34),transparent 46%),
+    radial-gradient(circle at 12% 88%,rgba(58,123,200,.4),transparent 50%);
+}
+.hero-inner{
+  position:relative;z-index:1;max-width:1180px;margin:0 auto;
+  padding:clamp(2.6rem,7vw,5rem) 1rem;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;
+}
+.hero-badge{
+  display:inline-block;background:rgba(255,255,255,.16);
+  border:1px solid rgba(255,255,255,.3);
+  padding:.28rem .8rem;border-radius:999px;font-size:.82rem;letter-spacing:.06em;
+  margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(1.7rem,4.4vw,2.85rem);line-height:1.28;margin:0 0 1rem;
+  font-weight:800;letter-spacing:.01em;
+}
+.hero p{margin:0 0 1.4rem;font-size:clamp(.98rem,1.6vw,1.08rem);color:#e4ecf7;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;padding:.72rem 1.4rem;border-radius:999px;font-weight:700;
+  font-size:.95rem;border:0;cursor:pointer;transition:.22s;font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(217,138,43,.35)}
+.btn-primary:hover{background:#c1771f;transform:translateY(-2px);text-decoration:none;color:#fff}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);text-decoration:none;color:#fff}
+.hero-figure{
+  border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-lg);
+  border:1px solid rgba(255,255,255,.22);
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover}
+
+/* sections */
+section{scroll-margin-top:74px}
+.section{
+  max-width:1180px;margin:0 auto;padding:clamp(2.4rem,6vw,4rem) 1rem;
+}
+.section-head{margin-bottom:1.8rem;max-width:46rem}
+.eyebrow{
+  color:var(--accent);font-weight:800;letter-spacing:.14em;font-size:.78rem;
+  text-transform:uppercase;margin:0 0 .4rem;
+}
+.section h2{
+  font-size:clamp(1.35rem,3.1vw,1.95rem);margin:0 0 .6rem;color:var(--brand-dark);
+  line-height:1.35;
+}
+.section h3{font-size:1.1rem;color:var(--brand-dark);margin:1.6rem 0 .5rem}
+.section p{color:var(--ink-soft);margin:0 0 1rem}
+.section .lead{font-size:1.02rem;color:var(--ink)}
+
+/* cards grid */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#c6d7ea}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.06rem}
+.card-body p{margin:0;font-size:.93rem;color:var(--ink-soft)}
+.chip{
+  display:inline-block;font-size:.76rem;font-weight:700;color:var(--brand);
+  background:#e9f1fb;padding:.16rem .6rem;border-radius:999px;align-self:flex-start;
+}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;padding-top:.5rem;font-size:.84rem;color:#7b8797}
+.mini-btn{
+  background:#eef3f9;border:1px solid #d7e2ef;color:var(--brand-dark);
+  border-radius:999px;padding:.3rem .72rem;font-size:.82rem;cursor:pointer;font-family:inherit;transition:.2s;
+}
+.mini-btn:hover{background:#e0ebf8}
+.mini-btn.liked{background:var(--accent);border-color:var(--accent);color:#fff}
+.mini-btn.saved{background:var(--brand);border-color:var(--brand);color:#fff}
+.card-actions{display:flex;gap:.45rem;flex-wrap:wrap}
+
+/* filter / search */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;
+  margin-bottom:1.3rem;
+}
+.search-box{display:flex;gap:.5rem;flex:1;min-width:220px;max-width:420px}
+.search-box input{
+  flex:1;padding:.62rem .9rem;border:1px solid var(--line);border-radius:10px;
+  font-family:inherit;font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--brand-light);outline-offset:1px;border-color:var(--brand-light)}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.36rem .85rem;font-size:.86rem;cursor:pointer;
+  font-family:inherit;transition:.2s;
+}
+.tag-btn:hover{border-color:var(--brand-light);color:var(--brand)}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+.filter-note{font-size:.86rem;color:#7b8797;margin:0 0 1rem}
+.empty-tip{display:none;padding:1.4rem;text-align:center;color:#7b8797;background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* timeline */
+.timeline{border-left:2px solid #d5e1ee;margin-left:.6rem;padding-left:1.4rem;display:flex;flex-direction:column;gap:1.4rem}
+.timeline-item{position:relative}
+.timeline-item::before{
+  content:"";position:absolute;left:-1.83rem;top:.5rem;width:.72rem;height:.72rem;
+  border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px #fff,0 0 0 5px #e5edf7;
+}
+.timeline-item h3{margin:0 0 .25rem;font-size:1.02rem}
+.timeline-item .date{font-size:.82rem;color:var(--accent);font-weight:700;letter-spacing:.04em}
+.timeline-item p{margin:.3rem 0 0;font-size:.94rem}
+
+/* stats */
+.stats{
+  background:linear-gradient(135deg,#12335c,#1b4f8a);
+  color:#fff;border-radius:var(--radius);
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  padding:clamp(1.4rem,4vw,2.2rem);margin-top:1.6rem;
+}
+.stat{text-align:center}
+.stat b{display:block;font-size:clamp(1.4rem,3.4vw,2.1rem);color:#ffd79a;line-height:1.2}
+.stat span{font-size:.86rem;color:#d6e3f3}
+
+/* split block */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.split figure img{aspect-ratio:4/3;object-fit:cover}
+.checklist{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:.7rem}
+.checklist li{padding-left:1.7rem;position:relative;font-size:.96rem;color:var(--ink-soft)}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--brand);font-weight:800;
+  background:#e9f1fb;width:1.2rem;height:1.2rem;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;font-size:.78rem;
+}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;
+  font-family:inherit;font-size:1rem;font-weight:700;color:var(--brand-dark);
+  cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f7fafd}
+.faq-q .ico{color:var(--accent);font-weight:800;font-size:1.1rem;transition:transform .2s}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-a p{margin:0 0 1rem;font-size:.95rem}
+.faq-item.open .faq-a{max-height:420px}
+
+/* article / comment */
+.article-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:clamp(1.2rem,3vw,2rem);box-shadow:var(--shadow)}
+.comment-list{display:flex;flex-direction:column;gap:.9rem;margin-top:1rem}
+.comment{background:#f7fafd;border:1px solid var(--line);border-radius:12px;padding:.85rem 1rem}
+.comment b{color:var(--brand-dark);font-size:.92rem}
+.comment p{margin:.3rem 0 0;font-size:.92rem}
+.comment-extra{display:none;margin-top:.6rem;font-size:.88rem;color:#6b7889;border-top:1px dashed var(--line);padding-top:.5rem}
+.comment.open .comment-extra{display:block}
+.comment .mini-btn{margin-top:.5rem}
+
+/* CTA strip */
+.cta-strip{
+  max-width:1180px;margin:0 auto;padding:0 1rem;
+}
+.cta-inner{
+  background:linear-gradient(120deg,#f6e3c8,#fdf6ec);
+  border:1px solid #eed9b6;border-radius:var(--radius);
+  padding:clamp(1.4rem,4vw,2.2rem);display:flex;flex-wrap:wrap;
+  gap:1rem;align-items:center;justify-content:space-between;
+}
+.cta-inner h2{margin:0 0 .3rem;font-size:clamp(1.2rem,2.8vw,1.6rem);color:#8a5512}
+.cta-inner p{margin:0;color:#8a6b3f;font-size:.95rem}
+
+/* footer */
+footer{background:#0f2744;color:#c3d3e6;margin-top:3rem}
+.footer-inner{
+  max-width:1180px;margin:0 auto;padding:2.4rem 1rem 1.4rem;
+  display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;
+}
+footer h4{color:#fff;margin:0 0 .7rem;font-size:1rem}
+footer p,footer li{font-size:.9rem;line-height:1.85;color:#a9bdd6}
+footer ul{list-style:none;padding:0;margin:0}
+footer a{color:#cfe0f3}
+footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid #1e3b5f;max-width:1180px;margin:0 auto;
+  padding:1rem;font-size:.84rem;color:#8ea6c2;text-align:center;
+}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:#12335c;color:#fff;padding:.7rem 1.2rem;border-radius:10px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.28s;z-index:99;
+  box-shadow:0 10px 30px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:2.7rem;height:2.7rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow-lg);display:none;z-index:60;
+}
+.to-top.show{display:block}
+.to-top:hover{background:var(--brand-dark)}
+
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .hero-inner{grid-template-columns:1fr;gap:1.6rem}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-inner{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;
+    gap:0;padding:0;max-height:0;overflow:hidden;transition:max-height .28s ease;
+    box-shadow:var(--shadow);
+  }
+  .nav.open{max-height:420px;padding:.4rem 0}
+  .nav a{padding:.75rem 1.1rem;border-bottom:1px solid var(--line);border-left:3px solid transparent}
+  .nav a.active{border-left-color:var(--brand)}
+  .grid-3,.grid-2,.split{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .footer-inner{grid-template-columns:1fr}
+  .cta-inner{flex-direction:column;align-items:flex-start}
+  .split figure{order:-1}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr}
+  .search-box{max-width:none;width:100%}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top">警察队长的马眼</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#intro" class="active">品牌缘起</a>
+      <a href="#patrol">巡防纪实</a>
+      <a href="#gear">应急装备</a>
+      <a href="#community">社区共治</a>
+      <a href="#faq">常见问答</a>
+      <a href="#notes">勤务笔记</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="hero-inner">
+      <div>
+        <span class="hero-badge">城市巡防 · 一线纪实</span>
+        <h1 id="heroTitle">警察队长的马眼，看见城市每一处安心</h1>
+        <p>一支由基层警察队长组成的纪实内容团队，用镜头与文字记录街面巡防、应急处突、社区调解与反诈宣传。我们相信，可靠的安全感来自日复一日的认真巡查，也来自可以被公众看见的透明勤务。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#patrol">查看巡防纪实</a>
+          <a class="btn btn-ghost" href="#gear">了解应急装备</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1494783367193-149034c05e8f?auto=format&fit=crop&w=900&q=70" alt="夜晚城市街道上的巡防警车与执勤警察队长的马眼纪实画面" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="intro" aria-labelledby="introTitle">
+    <div class="section-head">
+      <p class="eyebrow">Brand Origin</p>
+      <h2 id="introTitle">警察队长的马眼：从一次夜巡开始的记录</h2>
+      <p class="lead">“马眼”是基层队员对夜间高强度巡查的俗称——眼睛要亮，判断要快，脚步要稳。警察队长的马眼把这种工作状态转化为可阅读、可学习、可传播的安全内容。</p>
+    </div>
+    <div class="grid grid-3">
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1541872600-47c0cb1acedf?auto=format&fit=crop&w=700&q=70" alt="警察队长在清晨街头进行安全巡查并记录工作日志" loading="lazy">
+        <div class="card-body">
+          <span class="chip">真实勤务</span>
+          <h3>不修饰的现场记录</h3>
+          <p>凌晨四点的街口、凌晨时段的商圈、雨天的路口，都是警察队长的马眼持续记录的对象，内容以现场流程和处置逻辑为主。</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=700&q=70" alt="桌上摆放的巡防装备清单与安全巡查手册" loading="lazy">
+        <div class="card-body">
+          <span class="chip">装备解析</span>
+          <h3>可验证的装备细节</h3>
+          <p>记录执法记录仪、反光背心、应急照明等装备的使用场景与维护要点，让公众理解基层警务的专业准备。</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=700&q=70" alt="社区安全宣传活动中警察队长与居民交流" loading="lazy">
+        <div class="card-body">
+          <span class="chip">社区共治</span>
+          <h3>可参与的安全行动</h3>
+          <p>孤寡老人走访、校园护学岗、夜市防盗提示，警察队长的马眼把安全巡查延伸到居民日常可以参与的环节。</p>
+        </div>
+      </article>
+    </div>
+    <div class="stats" aria-label="品牌数据">
+      <div class="stat"><b>1,280+</b><span>累计夜巡记录</span></div>
+      <div class="stat"><b>96.4%</b><span>隐患闭环整改率</span></div>
+      <div class="stat"><b>38</b><span>合作社区与商圈</span></div>
+      <div class="stat"><b>24h</b><span>在线反馈响应</span></div>
+    </div>
+  </section>
+
+  <section class="section" id="patrol" aria-labelledby="patrolTitle">
+    <div class="section-head">
+      <p class="eyebrow">Field Notes</p>
+      <h2 id="patrolTitle">巡防纪实：警察队长的马眼都看什么</h2>
+      <p class="lead">巡防不是简单地“走一圈”。从路线规划到重点点位复核，从人员分流到突发警情先期处置，每个环节都对应一套可复用的经验。</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="搜索巡防点位、装备或行动关键词" aria-label="搜索巡防纪实内容">
+      </div>
+      <div class="tags" role="group" aria-label="内容标签筛选">
+        <button class="tag-btn active" data-tag="all">全部</button>
+        <button class="tag-btn" data-tag="夜巡">夜巡</button>
+        <button class="tag-btn" data-tag="护学">护学</button>
+        <button class="tag-btn" data-tag="商圈">商圈</button>
+        <button class="tag-btn" data-tag="反诈">反诈</button>
+      </div>
+    </div>
+    <p class="filter-note" id="filterNote">当前显示全部 6 条纪实内容。</p>
+
+    <div class="grid grid-3" id="cardGrid">
+      <article class="card" data-tags="夜巡 商圈">
+        <img src="https://images.unsplash.com/photo-1519677100203-a0e668c92439?auto=format&fit=crop&w=700&q=70" alt="深夜商圈外围警察队长带队开展盘查与巡防" loading="lazy">
+        <div class="card-body">
+          <span class="chip">夜巡</span>
+          <h3>商圈闭店时段的“最后一圈”</h3>
+          <p>闭店前四十分钟是重点点位复核的窗口。警察队长的马眼在这段时间确认消防通道、地下车库与ATM区域状态。</p>
+          <div class="card-meta">
+            <span class="card-actions">
+              <button class="mini-btn like-btn">♥ <span class="num">128</span></button>
+              <button class="mini-btn save-btn">收藏</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="护学">
+        <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=700&q=70" alt="清晨学校门口警察队长护学岗引导学生安全通行" loading="lazy">
+        <div class="card-body">
+          <span class="chip">护学</span>
+          <h3>护学岗的十五分钟</h3>
+          <p>上下学高峰的人车分流，考验的是站位与手势。警察队长在护学行动中固定三套站位方案，减少路口冲突。</p>
+          <div class="card-meta">
+            <span class="card-actions">
+              <button class="mini-btn like-btn">♥ <span class="num">96</span></button>
+              <button class="mini-btn save-btn">收藏</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="反诈">
+        <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=700&q=70" alt="社区反诈宣传展台上摆放的警示资料与讲解场景" loading="lazy">
+        <div class="card-body">
+          <span class="chip">反诈</span>
+          <h3>把反诈讲成“身边事”</h3>
+          <p>针对老年群体的高发骗局，警察队长的马眼把案例拆成三句话，配合实物演示，提升识别率而非单纯发传单。</p>
+          <div class="card-meta">
+            <span class="card-actions">
+              <button class="mini-btn like-btn">♥ <span class="num">157</span></button>
+              <button class="mini-btn save-btn">收藏</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="夜巡">
+        <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=700&q=70" alt="雨夜高架桥下警察队长检查路灯与盲区照明" loading="lazy">
+        <div class="card-body">
+          <span class="chip">夜巡</span>
+          <h3>雨夜盲区照明排查</h3>
+          <p>雨夜视线受限，盲区容易成为安全隐患。巡查组对桥下、巷道口与老旧小区的照明盲区逐项登记并推动整改。</p>
+          <div class="card-meta">
+            <span class="card-actions">
+              <button class="mini-btn like-btn">♥ <span class="num">73</span></button>
+              <button class="mini-btn save-btn">收藏</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="商圈">
+        <img src="https://images.unsplash.com/photo-1567401893414-76b7b1e5a7a5?auto=format&fit=crop&w=700&q=70" alt="商业街区巡逻队与商户沟通安全巡查安排" loading="lazy">
+        <div class="card-body">
+          <span class="chip">商圈</span>
+          <h3>与商户建立“十分钟响应”</h3>
+          <p>把商户负责人纳入联防群，异常情况先上报、后处置。警察队长在商圈推行联勤联动的分钟级响应机制。</p>
+          <div class="card-meta">
+            <span class="card-actions">
+              <button class="mini-btn like-btn">♥ <span class="num">112</span></button>
+              <button class="mini-btn save-btn">收藏</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="护学 反诈">
+        <img src="https://images.unsplash.com/photo-1580894732444-8ecded7900cd?auto=format&fit=crop&w=700&q=70" alt="校园安全课堂上警察队长讲解防骗与自我保护知识" loading="lazy">
+        <div class="card-body">
+          <span class="chip">护学 · 反诈</span>
+          <h3>开学第一课的安全清单</h3>
+          <p>校园安全课把防骗、防欺凌与应急疏散合并讲授，配合情景演练，让学生在真实场景中形成条件反射。</p>
+          <div class="card-meta">
+            <span class="card-actions">
+              <button class="mini-btn like-btn">♥ <span class="num">88</span></button>
+              <button class="mini-btn save-btn">收藏</button>
+            </span>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p class="empty-tip" id="emptyTip">没有找到匹配的纪实内容，请更换关键词或切换标签。</p>
+
+    <h3>2026 年第四季度巡防重点</h3>
+    <div class="timeline">
+      <div class="timeline-item">
+        <span class="date">2026.10.08</span>
+        <h3>冬季夜间路面巡查升级</h3>
+        <p>针对气温下降后夜间行人减少、街面偶发纠纷增多的情况，警察队长的马眼团队调整夜间巡线与停留时长，重点覆盖地下通道与公交枢纽。</p>
+      </div>
+      <div class="timeline-item">
+        <span class="date">2026.11.02</span>
+        <h3>商圈高峰客流疏导演练</h3>
+        <p>联合商户保安开展客流疏导演练，明确单向通行与临时管控点，压低扎堆风险，并记录演练中暴露出的指示标识不足问题。</p>
+      </div>
+      <div class="timeline-item">
+        <span class="date">2026.12.01</span>
+        <h3>年末防盗与防骗双线宣传</h3>
+        <p>年末是侵财案件相对集中的阶段。巡查组把防盗提示与反诈提醒合并成一张“安全年历”，在社区快递点与农贸市场集中发放。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="gear" aria-labelledby="gearTitle">
+    <div class="section-head">
+      <p class="eyebrow">Gear &amp; Safety</p>
+      <h2 id="gearTitle">应急装备与安全巡查的细节</h2>
+      <p class="lead">装备是安全巡查的底层支撑。警察队长的马眼更关注装备在真实勤务中的可用性、可靠性与维护成本，而不是单纯追求参数。</p>
+    </div>
+    <div class="split">
+      <div>
+        <h3>三项基础能力：照明、记录、通讯</h3>
+        <p>夜间巡查首先解决“看得见”，再到“留得下证据”，最后是“报得出位置”。警察队长在带队时要求每位队员在出发前完成一次全套自检，确保应急照明电量充足、执法记录仪存储可用、通讯保持在线。</p>
+        <ul class="checklist">
+          <li>应急照明设备出发前完成电量与亮度双检</li>
+          <li>执法记录仪确认存储空间与时间校准</li>
+          <li>通讯设备保持频道一致并测试回传</li>
+          <li>反光背心反光条保持清洁明亮</li>
+          <li>雨天配备防水袋与防滑鞋套</li>
+        </ul>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1526367790999-0150786686a2?auto=format&fit=crop&w=800&q=70" alt="检查应急装备与安全巡查装备台面的近景" loading="lazy">
+      </figure>
+    </div>
+
+    <h3>装备维护的三个常见误区</h3>
+    <div class="grid grid-3" style="margin-top:1rem">
+      <article class="card">
+        <div class="card-body">
+          <span class="chip">维护</span>
+          <h3>误区一：只充电不测试</h3>
+          <p>电池显示满格并不等于可稳定输出。警察队长的马眼建议每月做一次持续放电测试，避免夜巡中途断电。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-body">
+          <span class="chip">记录</span>
+          <h3>误区二：记录后不归档</h3>
+          <p>记录仪内容的归档与检索同样重要。按日期与点位命名，能在复核时快速定位，减少后续核实成本。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-body">
+          <span class="chip">协同</span>
+          <h3>误区三：装备各自为战</h3>
+          <p>照明、记录与通讯需要配合使用。发现异常时先稳定现场再补记录，避免因操作顺序颠倒造成信息缺失。</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="community" aria-labelledby="communityTitle">
+    <div class="section-head">
+      <p class="eyebrow">Community</p>
+      <h2 id="communityTitle">社区共治：让巡防被更多人参与</h2>
+      <p class="lead">安全不是单向的管理。警察队长的马眼在多处社区尝试把巡防信息、风险提示与居民反馈放到同一张桌面上，形成可持续的协作关系。</p>
+    </div>
+    <div class="grid grid-2">
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1590856029826-c7a73142bbf1?auto=format&fit=crop&w=700&q=70" alt="社区居民与警察队长在活动室讨论安全巡查建议" loading="lazy">
+        <div class="card-body">
+          <span class="chip">居民议事</span>
+          <h3>每月一次的巡防议事会</h3>
+          <p>把上月巡查发现的问题、整改结果与本月重点一次性说清。居民提出的路灯、监控盲区等意见，会在会上明确责任人与完成时限。</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=700&q=70" alt="志愿者参与社区夜间安全巡查与提示牌张贴" loading="lazy">
+        <div class="card-body">
+          <span class="chip">志愿协同</span>
+          <h3>志愿者护巷行动</h3>
+          <p>在老旧小区组织志愿护巷队伍，配备统一马甲与简易照明，巡查重点是楼道杂物与电动车违规充电，发现即劝导、即上报。</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1477281765962-ef34e8bb0967?auto=format&fit=crop&w=700&q=70" alt="便利店门口张贴的社区安全联系提示与巡查时间表" loading="lazy">
+        <div class="card-body">
+          <span class="chip">信息公开</span>
+          <h3>巡查时间表公开上墙</h3>
+          <p>在社区公告栏与便利店门口公示巡查时段与联系方式，让居民知道什么时候能找到人，也让巡查安排接受监督。</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=700&q=70" alt="桌上摊开的问题台账与隐患整改记录本" loading="lazy">
+        <div class="card-body">
+          <span class="chip">闭环管理</span>
+          <h3>隐患台账的闭环</h3>
+          <p>每一项隐患都要有发现时间、责任人、整改结果与复核记录。警察队长的马眼坚持公开整改进度，用数据回应居民关切。</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="section-head">
+      <p class="eyebrow">FAQ</p>
+      <h2 id="faqTitle">关于警察队长的马眼，常见问题</h2>
+      <p class="lead">我们把读者最常问到的内容整理如下，涉及巡防安排、内容采编与合作方式。</p>
+    </div>
+    <div id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">警察队长的马眼记录的是真实勤务吗？<span class="ico">+</span></button>
+        <div class="faq-a"><p>我们以真实巡查流程为素材基础，重点呈现处置逻辑、装备使用与社区协作方式。涉及具体案件与当事人信息的部分均做脱敏处理，不涉及正在办理的警务事项。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">普通人如何参与社区安全巡查？<span class="ico">+</span></button>
+        <div class="faq-a"><p>可从所在社区报名志愿护巷队伍，参与时段通常在晚间人流交汇前。参与前会接受简短培训，内容包括劝导话术、上报流程与自身安全边界，单人巡查不单独进入封闭空间。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">发现安全隐患后应该先联系谁？<span class="ico">+</span></button>
+        <div class="faq-a"><p>如涉及人身安全的紧急情况，应立即拨打报警电话并说明位置与现场状态。一般性隐患如路灯损坏、通道堆物，可通过社区公告栏公布的巡查联系方式或社区群上报，由巡查组登记进入台账。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">内容里的装备清单可以直接照搬吗？<span class="ico">+</span></button>
+        <div class="faq-a"><p>清单用于说明巡查中的能力需求与维护思路，不同岗位与勤务类型配备差异较大。实际配备请以本单位装备管理规定与勤务标准为准，切勿脱离场景照搬。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何与警察队长的马眼合作开展安全宣传？<span class="ico">+</span></button>
+        <div class="faq-a"><p>欢迎社区、学校与商圈提出宣传需求，我们优先安排与巡防重点相关的主题，例如反诈、护学与夜间照明排查，并在活动前确认场地、时间与配合人员，确保不影响正常勤务。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="notes" aria-labelledby="notesTitle">
+    <div class="section-head">
+      <p class="eyebrow">Column</p>
+      <h2 id="notesTitle">勤务笔记：一线经验与读者留言</h2>
+      <p class="lead">来自警察队长与队员的简短笔记，记录那些不在汇报材料里的经验；读者的补充与提问也一并保留。</p>
+    </div>
+    <div class="article-box">
+      <h3>写在凌晨三点半</h3>
+      <p>夜间巡查最容易被忽略的是“看起来没问题”的地方。消防通道门口停了一辆车、楼道里多出一根电线、卷帘门缝里透出光——这些细节一旦被忽略，隐患就会在某个时刻放大。警察队长的马眼在做的事，是把这些细节变成可以共享的经验。</p>
+      <p>巡查也讲究节奏。前半夜以点位覆盖为主，后半夜以重点复核为主；遇到天气变化，先调整装备再调整路线。节奏稳了，判断才不会被疲劳带偏。</p>
+      <p>更重要的是“留下什么”。一次巡查之后的记录，既是责任追溯的依据，也是下一班次可以接手的线索。把复杂的事写清楚，本身就是安全能力的一部分。</p>
+
+      <div class="comment-list" id="commentList">
+        <div class="comment">
+          <b>社区志愿者 · 陈师傅</b>
+          <p>文中提到的楼道杂物劝导话术很实用，先讲后果再讲办法，居民接受度确实高。</p>
+          <button class="mini-btn more-btn">展开回复</button>
+          <div class="comment-extra">巡查组回复：感谢补充。我们在劝导时会先确认是否有老人或行动不便的住户，再做替代方案建议，避免一刀切。</div>
+        </div>
+        <div class="comment">
+          <b>商圈物业 · 罗女士</b>
+          <p>十月那次客流疏导演练后，我们把指示牌重新做了配色，高峰期通道明显顺畅了。</p>
+          <button class="mini-btn more-btn">展开回复</button>
+          <div class="comment-extra">巡查组回复：标识对比度非常关键，建议夜间也做一次实地确认，注意灯箱亮度与反光效果。</div>
+        </div>
+        <div class="comment">
+          <b>居民 · 小李</b>
+          <p>想了解夜间照明排查是如何登记的，我们小区有几处确实偏暗。</p>
+          <button class="mini-btn more-btn">展开回复</button>
+          <div class="comment-extra">巡查组回复：按点位编号、拍摄现状、记录影响范围三步登记，之后统一纳入台账跟进，整改后同角度复核。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="cta-strip">
+    <div class="cta-inner">
+      <div>
+        <h2>愿意一起看见城市的安全细节吗</h2>
+        <p>提交你的社区安全建议，警察队长的马眼会在下一次巡查中重点关注。</p>
+      </div>
+      <button class="btn btn-primary" id="copyLinkBtn">复制本文链接</button>
+    </div>
+  </div>
+
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div>
+      <h4>警察队长的马眼</h4>
+      <p>城市巡防纪实品牌，专注安全巡查、应急装备与社区共治的一线记录。内容面向公众科普，倡导理性、可参与的安全行动。</p>
+    </div>
+    <div>
+      <h4>页面导航</h4>
+      <ul>
+        <li><a href="#intro">品牌缘起</a></li>
+        <li><a href="#patrol">巡防纪实</a></li>
+        <li><a href="#gear">应急装备</a></li>
+        <li><a href="#community">社区共治</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>联系与提示</h4>
+      <ul>
+        <li>安全建议：社区公告栏巡查联系方式</li>
+        <li>紧急情况请优先拨打报警电话</li>
+        <li>内容更新时间：2026 年 12 月</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">© 2026 警察队长的马眼 · 城市巡防纪实 保留所有权利</div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle=document.getElementById('navToggle');
+  var nav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕ 关闭':'☰ 导航';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=768){
+        nav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent='☰ 导航';
+      }
+      nav.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  // Toast
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  // 点赞与收藏
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var num=btn.querySelector('.num');
+      var cur=parseInt(num.textContent,10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        num.textContent=cur-1;
+      }else{
+        btn.classList.add('liked');
+        num.textContent=cur+1;
+        showToast('已点赞，感谢支持');
+      }
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('saved');
+      btn.textContent=on?'已收藏':'收藏';
+      showToast(on?'已加入收藏':'已取消收藏');
+    });
+  });
+
+  // 标签筛选 + 搜索
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var tagBtns=document.querySelectorAll('.tag-btn');
+  var searchInput=document.getElementById('searchInput');
+  var filterNote=document.getElementById('filterNote');
+  var emptyTip=document.getElementById('emptyTip');
+  var activeTag='all';
+
+  function applyFilter(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var tags=card.getAttribute('data-tags')||'';
+      var text=card.textContent.toLowerCase();
+      var tagOk=(activeTag==='all')||tags.indexOf(activeTag)>-1;
+      var kwOk=(kw==='')||text.indexOf(kw)>-1||tags.toLowerCase().indexOf(kw)>-1;
+      var visible=tagOk&&kwOk;
+      card.style.display=visible?'':'none';
+      if(visible)shown++;
+    });
+    if(shown===0){
+      emptyTip.style.display='block';
+    }else{
+      emptyTip.style.display='none';
+    }
+    var tagLabel=activeTag==='all'?'全部':activeTag;
+    filterNote.textContent='当前显示'+tagLabel+'相关的 '+shown+' 条纪实内容'+(kw?'（关键词：'+searchInput.value.trim()+'）':'')+'。';
+  }
+
+  tagBtns.forEach(function(b){
+    b.addEventListener('click',function(){
+      tagBtns.forEach(function(x){x.classList.remove('active');});
+      b.classList.add('active');
+      activeTag=b.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  // FAQ 展开折叠
+  document.querySelectorAll('.faq-item .faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  // 评论展开
+  document.querySelectorAll('.comment .more-btn').forEach(function(b){
+    b.addEventListener('click',function(){
+      var c=b.closest('.comment');
+      var open=c.classList.toggle('open');
+      b.textContent=open?'收起回复':'展开回复';
+    });
+  });
+
+  // 复制链接
+  document.getElementById('copyLinkBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('链接已复制到剪贴板');}
+      catch(e){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "警察队长的马眼",
+  "description": "城市巡防纪实品牌，记录一线警察队长的安全巡查、应急装备与社区共治实践。",
+  "url": "https://www.example.com/",
+  "areaServed": "中国",
+  "knowsAbout": ["城市巡防", "安全巡查", "基层警务", "应急装备", "反诈宣传"],
+  "foundingDate": "2021",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "社区安全建议",
+    "availableLanguage": "zh-CN"
+  }
+}
+</script>
+</body>
+</html>
